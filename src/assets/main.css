@@ -1,0 +1,68 @@
+@import './base.css';
+
+a,
+.green {
+  text-decoration: none;
+  color: hsla(160, 100%, 37%, 1);
+  transition: 0.4s;
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: hsla(160, 100%, 37%, 0.2);
+  }
+}
+
+/* Todo App Base Styles */
+.todo-container {
+  max-width: 520px;
+  margin: 3rem auto;
+  padding: 1.5rem;
+  background-color: var(--input-bg);
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.todo-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* Input */
+.todo-input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--input-border);
+  background-color: var(--input-bg);
+  color: var(--input-text);
+  outline: none;
+}
+
+.todo-input::placeholder {
+  color: gray;
+}
+
+/* Filters */
+.todo-filters {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.todo-filters button {
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  border: 1px solid var(--input-border);
+  background: transparent;
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+.todo-filters button:hover {
+  opacity: 0.8;
+}
+
+
